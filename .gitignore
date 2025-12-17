@@ -1,7 +1,4 @@
 venv/
-similarity.pkl
-movie_dict.pkl
-movies.pkl
 *.pkl
-__pycache__/
+_pycache_/
 .ipynb_checkpoints/
